@@ -1,0 +1,57 @@
+feature,mean_abs_shap
+num__is_month_to_month,0.58198744
+num__tenure_to_charges_ratio,0.38749698
+cat__TechSupport_No,0.3061989
+cat__OnlineSecurity_No,0.26601103
+cat__Dependents_No,0.179533
+cat__PaperlessBilling_Yes,0.17176758
+cat__gender_Male,0.16261494
+num__is_fiber,0.15849084
+cat__gender_Female,0.15111764
+num__is_electronic_check,0.14769334
+cat__Contract_Two year,0.11933133
+num__tenure,0.11905819
+cat__OnlineBackup_No,0.11874013
+cat__MultipleLines_No,0.10573553
+cat__StreamingMovies_Yes,0.093187526
+cat__Partner_No,0.09232463
+num__MonthlyCharges,0.091237456
+cat__Partner_Yes,0.082882
+cat__Dependents_Yes,0.07529534
+num__avg_monthly_spend_diff,0.07503212
+cat__Contract_One year,0.06960706
+cat__StreamingTV_Yes,0.06800372
+cat__DeviceProtection_No,0.04409088
+cat__PaymentMethod_Credit card (automatic),0.036781114
+cat__TechSupport_Yes,0.033578224
+cat__PaymentMethod_Mailed check,0.033136193
+cat__PaymentMethod_Bank transfer (automatic),0.031064697
+cat__InternetService_DSL,0.027327932
+cat__OnlineSecurity_Yes,0.024416463
+num__is_month_to_month_high_charge,0.023597755
+cat__PaperlessBilling_No,0.021810282
+num__TotalCharges,0.021273647
+num__clv_proxy,0.020375747
+num__service_adoption_count,0.017396597
+cat__MultipleLines_Yes,0.016448183
+cat__OnlineBackup_Yes,0.014812261
+cat__StreamingTV_No,0.014299702
+cat__DeviceProtection_Yes,0.010279399
+cat__StreamingMovies_No,0.010033612
+num__has_security_suite,0.0032800166
+num__SeniorCitizen,0.0029219508
+cat__PhoneService_No,0.0027914364
+cat__InternetService_No,0.001917475
+num__is_new_customer,0.0
+cat__PhoneService_Yes,0.0
+num__has_streaming,0.0
+cat__InternetService_Fiber optic,0.0
+cat__MultipleLines_No phone service,0.0
+cat__TechSupport_No internet service,0.0
+cat__DeviceProtection_No internet service,0.0
+cat__OnlineBackup_No internet service,0.0
+cat__OnlineSecurity_No internet service,0.0
+cat__Contract_Month-to-month,0.0
+cat__StreamingMovies_No internet service,0.0
+cat__StreamingTV_No internet service,0.0
+cat__PaymentMethod_Electronic check,0.0

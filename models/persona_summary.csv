@@ -1,0 +1,5 @@
+persona_id,persona,n_customers,avg_tenure,avg_monthly_charges,avg_clv_proxy,avg_service_adoption,pct_month_to_month,churn_rate_pct
+0,High-Value Loyalists,1884,60.2,91.55,6606.45,5.82,15.3,12.85
+1,At-Risk Newcomers,1481,2.5,54.74,799.87,1.96,95.4,52.94
+2,Price-Sensitive Month-to-Month,1995,23.7,77.11,2750.58,3.51,92.6,37.69
+3,Dormant Low-Tier,1683,37.7,28.96,1432.2,1.68,19.3,5.41
